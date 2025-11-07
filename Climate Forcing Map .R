@@ -19,7 +19,7 @@ combined_borders <- st_union(new_border, world_boundaries)
 
 
 #  Load resampled raster files from directory -----------------------------
-resampled_dir <- "E:\MyThesis\DAMIP\DAMIP-result-(justHist)-phase6\result"
+resampled_dir <- "E:\DAMIP\DAMIP-result-(justHist)-phase6\result"
 resampled_files <- list.files(resampled_dir, pattern = "\\.nc$", full.names = TRUE)
 
 # Load rasters ------------------------------------------------------------
@@ -53,9 +53,7 @@ legendArgs <- list(fun = draw.colorkey,
                                                         labels = formatted_guide_values,
                                                         cex = 0.6, fontface = "bold",
                                                         fontfamily = "Times New Roman"))), corner = c(1.1, 0.5))
-
 #x11(width = 50, height = 40)
-
 
 #  Define new labels for each map -----------------------------------------
 new_labels <- c("SSP2-4.5-ALL(2026-2050)","SSP2-4.5-GHG(2026-2050)","SSP2-4.5-NAT(2026-2050)",
@@ -91,3 +89,4 @@ spplot(temp, at = guide_values, col.regions = custom_colors,
 )
 
 dev.off()
+
