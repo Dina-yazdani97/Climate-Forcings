@@ -1,4 +1,5 @@
-🌍Climate Forcing Map\n (30DayMapChallenge)
+🌍Climate Forcing Map\
+(30DayMapChallenge)\
 This repository demonstrates how to create a simple maps for climate forcing using R programming language.
 
 🧰 Tools & Libraries
